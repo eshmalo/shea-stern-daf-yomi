@@ -10187,5 +10187,12 @@
     "title": "Daf 12 Arachin 410-421?",
     "video": "media/495279.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "495549": {
+    "audio": "media/495549.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 13 ",
+    "video": "media/495549.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
