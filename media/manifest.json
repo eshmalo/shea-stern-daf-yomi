@@ -10194,5 +10194,12 @@
     "title": "Daf 13 ",
     "video": "media/495549.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "495888": {
+    "audio": "media/495888.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 14 ",
+    "video": "media/495888.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
