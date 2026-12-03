@@ -10208,5 +10208,12 @@
     "title": "Daf 15 Loshon Hora",
     "video": "media/496192.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "496509": {
+    "audio": "media/496509.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 16 Loshon Hora-Tochocho",
+    "video": "media/496509.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
