@@ -10227,5 +10227,12 @@
     "title": "\u05d1\"\u05e9-\u05d1\"\u05d4 Both? Shabbos Chanukah",
     "video": "media/496854.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "496846": {
+    "audio": "media/496846.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 17 Arachin",
+    "video": "media/496846.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
