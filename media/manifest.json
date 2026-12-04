@@ -10215,5 +10215,17 @@
     "title": "Daf 16 Loshon Hora-Tochocho",
     "video": "media/496509.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "496847": {
+    "audio": "media/496847.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 18 Arachin"
+  },
+  "496854": {
+    "audio": "media/496854.mp3",
+    "intro_trimmed": 7.5,
+    "title": "\u05d1\"\u05e9-\u05d1\"\u05d4 Both? Shabbos Chanukah",
+    "video": "media/496854.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
