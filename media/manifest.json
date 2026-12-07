@@ -10234,5 +10234,19 @@
     "title": "Daf 17 Arachin",
     "video": "media/496846.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "497324": {
+    "audio": "media/497324.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 20 Arachin",
+    "video": "media/497324.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "497325": {
+    "audio": "media/497325.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 19 Arachin",
+    "video": "media/497325.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
