@@ -10262,5 +10262,24 @@
     "title": "Daf 23 Arachin",
     "video": "media/498150.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "498487": {
+    "audio": "media/498487.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 25 Arachin"
+  },
+  "498493": {
+    "audio": "media/498493.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Seeing Hashem-The Light of the Menorah",
+    "video": "media/498493.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "498494": {
+    "audio": "media/498494.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 24 Arachin",
+    "video": "media/498494.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
