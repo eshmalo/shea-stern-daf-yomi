@@ -10288,5 +10288,12 @@
     "title": "Daf 26 Arachin",
     "video": "media/498748.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "499008": {
+    "audio": "media/499008.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 27 Arachin",
+    "video": "media/499008.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
