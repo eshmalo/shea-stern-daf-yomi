@@ -10316,5 +10316,19 @@
     "title": "Daf 30 Arachin",
     "video": "media/499855.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "500281": {
+    "audio": "media/500281.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 31 Arachin",
+    "video": "media/500281.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "500283": {
+    "audio": "media/500283.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Parash Vayigash: \u05db\u05de\u05d9\u05dd \u05e4\u05e0\u05d9\u05dd \u05d0\u05dc \u05e4\u05e0\u05d9\u05dd",
+    "video": "media/500283.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
