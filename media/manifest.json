@@ -10335,5 +10335,12 @@
     "audio": "media/500373.mp3",
     "intro_trimmed": 7.5,
     "title": "Daf 32 Arachin"
+  },
+  "500453": {
+    "audio": "media/500453.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 33 Arachin",
+    "video": "media/500453.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
