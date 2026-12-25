@@ -10370,5 +10370,24 @@
     "title": "Daf 4 Temurah",
     "video": "media/501727.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "502019": {
+    "audio": "media/502019.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 5 Temurah",
+    "video": "media/502019.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "502021": {
+    "audio": "media/502021.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 6 Temurah"
+  },
+  "502025": {
+    "audio": "media/502025.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Parasha Veyichi: \u05e4\u05e7\u05d3 \u05d9\u05e4\u05e7\u05d5\u05d3",
+    "video": "media/502025.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
