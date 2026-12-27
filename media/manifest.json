@@ -10389,5 +10389,12 @@
     "title": "Parasha Veyichi: \u05e4\u05e7\u05d3 \u05d9\u05e4\u05e7\u05d5\u05d3",
     "video": "media/502025.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "502243": {
+    "audio": "media/502243.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 7 Temurah",
+    "video": "media/502243.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
