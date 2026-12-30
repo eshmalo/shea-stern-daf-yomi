@@ -10410,5 +10410,12 @@
     "title": "Daf 9 Temurah",
     "video": "media/502812.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "503047": {
+    "audio": "media/503047.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 10 Temurah",
+    "video": "media/503047.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
