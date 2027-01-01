@@ -10424,5 +10424,19 @@
     "title": "Daf 11 Temurah",
     "video": "media/503442.mp4",
     "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "503766": {
+    "audio": "media/503766.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Daf 12 Temurah",
+    "video": "media/503766.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
+  },
+  "503767": {
+    "audio": "media/503767.mp3",
+    "intro_trimmed": 7.5,
+    "title": "Parasha Shemot: \u05de\u05e8\u05d0\u05d4 \u05d4\u05e1\u05e0\u05d4",
+    "video": "media/503767.mp4",
+    "delogo": "x=1:y=288:w=96:h=71"
   }
 }
